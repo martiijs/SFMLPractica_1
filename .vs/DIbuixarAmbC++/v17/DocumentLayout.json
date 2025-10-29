@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\AluCiclesGS2\\MJS\\PROG2\\DIbuixarAmbC\u002B\u002B\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DE9974DF-FA9F-417A-937E-A6FDAFE2CA05}|DIbuixarAmbC\u002B\u002B\\DIbuixarAmbC\u002B\u002B.vcxproj|E:\\AluCiclesGS2\\MJS\\PROG2\\DIbuixarAmbC\u002B\u002B\\DIbuixarAmbC\u002B\u002B\\DIbuixarAmbC\u002B\u002B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DE9974DF-FA9F-417A-937E-A6FDAFE2CA05}|DIbuixarAmbC\u002B\u002B\\DIbuixarAmbC\u002B\u002B.vcxproj|solutionrelative:DIbuixarAmbC\u002B\u002B\\DIbuixarAmbC\u002B\u002B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DIbuixarAmbC\u002B\u002B.cpp",
+              "DocumentMoniker": "E:\\AluCiclesGS2\\MJS\\PROG2\\DIbuixarAmbC\u002B\u002B\\DIbuixarAmbC\u002B\u002B\\DIbuixarAmbC\u002B\u002B.cpp",
+              "RelativeDocumentMoniker": "DIbuixarAmbC\u002B\u002B\\DIbuixarAmbC\u002B\u002B.cpp",
+              "ToolTip": "E:\\AluCiclesGS2\\MJS\\PROG2\\DIbuixarAmbC\u002B\u002B\\DIbuixarAmbC\u002B\u002B\\DIbuixarAmbC\u002B\u002B.cpp",
+              "RelativeToolTip": "DIbuixarAmbC\u002B\u002B\\DIbuixarAmbC\u002B\u002B.cpp",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-26T10:15:47.108Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
